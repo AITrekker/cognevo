@@ -1,26 +1,26 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Briefcase, Code, BarChart3, Bot } from 'lucide-react';
+import { Camera, DatabaseZap, Search, Clapperboard } from 'lucide-react';
 
 const services = [
   {
-    icon: <Briefcase className="w-8 h-8 text-primary" />,
-    title: 'Strategic Consulting',
-    description: 'Tailored business strategies to navigate market complexities and drive growth.',
+    icon: <Camera className="w-8 h-8 text-primary" />,
+    title: 'Knowledge Capture',
+    description: 'Easily record repair procedures with video and audio on any device, capturing what the manual misses.',
   },
   {
-    icon: <Code className="w-8 h-8 text-primary" />,
-    title: 'Software Development',
-    description: 'Custom software solutions, from web applications to mobile apps, built for performance.',
+    icon: <DatabaseZap className="w-8 h-8 text-primary" />,
+    title: 'AI-Powered Ingestion',
+    description: 'Automatically transcribe, tag, and index tribal knowledge alongside technical manuals in a vector database.',
   },
   {
-    icon: <BarChart3 className="w-8 h-8 text-primary" />,
-    title: 'Data Analytics',
-    description: 'Unlock insights from your data to make informed decisions and gain a competitive edge.',
+    icon: <Search className="w-8 h-8 text-primary" />,
+    title: 'Contextual Retrieval',
+    description: 'Instantly find the exact solution with a powerful RAG-based assistant that understands your problem.',
   },
   {
-    icon: <Bot className="w-8 h-8 text-primary" />,
-    title: 'AI Integration',
-    description: 'Leverage artificial intelligence to automate processes and enhance user experiences.',
+    icon: <Clapperboard className="w-8 h-8 text-primary" />,
+    title: 'On-Demand Video',
+    description: 'Generate clear, narrated "how-to" videos from captured expertise when and where you need it most.',
   },
 ];
 
@@ -29,9 +29,9 @@ export default function Offerings() {
     <section id="services" className="w-full py-12 md:py-24 lg:py-32">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Our Services</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">How It Works</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
-            We provide a comprehensive suite of services to fuel your startup's journey from idea to market leader.
+            We provide a comprehensive suite of tools to transform your team's on-the-job expertise into a lasting, searchable asset.
           </p>
         </div>
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">

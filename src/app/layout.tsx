@@ -4,7 +4,7 @@ import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
   title: 'Cognevo',
-  description: 'A clean, static website for a startup to showcase its mission and offerings.',
+  description: 'Capture, understand, and share tribal knowledge.',
 };
 
 export default function RootLayout({

@@ -16,7 +16,7 @@ export default function About() {
           <div className="space-y-2">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">About Cognevo</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              We are a passionate team of innovators and problem-solvers dedicated to helping startups thrive. Our mission is to provide the tools and expertise necessary for sustainable growth and success in a competitive landscape.
+              In high-stakes environments, critical knowledge lives in the heads of experienced technicians, but is rarely captured. Cognevo was born from a simple idea: what if we could durably store that tribal knowledge, understand it, and make it available for anyone, anytime, in a format they can use? We're on a mission to solve the "missing data" problem, one repair at a time.
             </p>
           </div>
         </div>

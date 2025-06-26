@@ -52,7 +52,7 @@ export default function Contact() {
         <div className="space-y-4 text-left">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">Contact Us</h2>
           <p className="text-muted-foreground">
-            Have a project in mind or want to learn more? We'd love to hear from you.
+            Ready to transform your team's expertise into a durable asset? We'd love to hear from you.
           </p>
           <div className="space-y-4 mt-6">
             <div className="flex items-center gap-4">

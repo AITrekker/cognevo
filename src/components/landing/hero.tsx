@@ -9,10 +9,10 @@ export default function Hero() {
         <div className="grid gap-6 lg:grid-cols-2 lg:gap-12 xl:gap-16 items-center">
           <div className="space-y-4">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl font-headline text-primary">
-              Innovate. Evolve. Succeed.
+              Capture Expertise. Share Knowledge.
             </h1>
             <p className="max-w-[600px] text-muted-foreground md:text-xl">
-              Cognevo empowers startups to reach their full potential through cutting-edge solutions and strategic guidance.
+              Cognevo turns undocumented field expertise into accessible, on-demand video training, saving time and empowering your workforce.
             </p>
             <div className="flex flex-col gap-2 min-[400px]:flex-row">
               <Button asChild size="lg">
@@ -29,7 +29,7 @@ export default function Hero() {
             height="400"
             alt="Hero Image"
             className="mx-auto aspect-video overflow-hidden rounded-xl object-cover"
-            data-ai-hint="abstract modern"
+            data-ai-hint="knowledge technology"
           />
         </div>
       </div>
