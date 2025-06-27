@@ -3,6 +3,8 @@ import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 
 export default function Hero() {
+  const imageSrc = "https://placehold.co/600x400.png";
+  
   return (
     <section id="home" className="w-full py-24 md:py-32 lg:py-40">
       <div className="container px-4 md:px-6">
@@ -24,12 +26,13 @@ export default function Hero() {
             </div>
           </div>
           <Image
-            src="https://placehold.co/600x400.png"
+            src={imageSrc}
             width="600"
             height="400"
             alt="Hero Image"
             className="mx-auto aspect-video overflow-hidden rounded-xl object-cover"
-            data-ai-hint="technician training"
+            priority
+            data-ai-hint="technician machinery"
           />
         </div>
       </div>
