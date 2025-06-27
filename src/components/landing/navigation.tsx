@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import { Menu, BrainCog, FileVideo2, Lightbulb, Captions, FileSearch, GraduationCap } from 'lucide-react';
+import { Menu, BrainCog, FileVideo2, Lightbulb, Video } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
@@ -14,6 +14,25 @@ const navLinks = [
   { href: '#industries', label: 'Customers' },
   { href: '#contact', label: 'Contact' },
 ];
+
+const BrainLightbulbIcon = ({className}: {className?: string}) => (
+    <div className={className}>
+        <div className="relative w-full h-full">
+            <BrainCog className="w-full h-full text-blue-500" />
+            <Lightbulb className="absolute w-1/2 h-1/2 text-yellow-400 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+        </div>
+    </div>
+);
+
+const BrainVideoIcon = ({className}: {className?: string}) => (
+    <div className={className}>
+        <div className="relative w-full h-full">
+            <BrainCog className="w-full h-full text-blue-500" />
+            <Video className="absolute w-1/2 h-1/2 text-red-500 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+        </div>
+    </div>
+);
+
 
 const logoOptions = [
     {
@@ -35,22 +54,16 @@ const logoOptions = [
         color: 'text-yellow-500',
     },
     {
-        Icon: Captions,
-        name: 'Structured Knowledge',
-        description: 'Highlights the AI-powered transcription and data structuring, making expertise clear and accessible.',
-        color: 'text-indigo-500',
+        Icon: BrainLightbulbIcon,
+        name: 'Inspired Knowledge',
+        description: 'Combines cognitive processes with innovative ideas, sparking new solutions.',
+        color: '',
     },
     {
-        Icon: FileSearch,
-        name: 'Searchable Expertise',
-        description: 'Emphasizes the ability to instantly find specific information within your knowledge base.',
-        color: 'text-green-500',
-    },
-    {
-        Icon: GraduationCap,
-        name: 'Empowered Learning',
-        description: 'Focuses on the training, upskilling, and educational outcomes for the workforce.',
-        color: 'text-red-500',
+        Icon: BrainVideoIcon,
+        name: 'Visualized Expertise',
+        description: 'Represents the capture of expert thought directly into a video format.',
+        color: '',
     },
 ];
 
