@@ -1,0 +1,55 @@
+import Image from 'next/image';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+
+const teamMembers = [
+  {
+    name: 'Alex Chen',
+    title: 'CEO & Co-Founder',
+    bio: 'Visionary leader with a passion for transforming industrial processes through technology. Alex brings over 15 years of experience in enterprise software and operational excellence.',
+    image: 'https://placehold.co/400x400.png',
+    dataAiHint: 'professional headshot man',
+  },
+  {
+    name: 'Dr. Evelyn Reed',
+    title: 'CTO & Co-Founder',
+    bio: 'Pioneering AI researcher focused on multi-modal data fusion and generative models. Evelyn leads our technical strategy, turning complex research into practical, powerful tools.',
+    image: 'https://placehold.co/400x400.png',
+    dataAiHint: 'professional headshot woman',
+  },
+];
+
+export default function Team() {
+  return (
+    <section id="team" className="w-full py-12 md:py-24 lg:py-32">
+      <div className="container px-4 md:px-6">
+        <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Meet Our Founders</h2>
+          <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
+            Driven by a shared passion for innovation and a deep understanding of industrial challenges.
+          </p>
+        </div>
+        <div className="grid gap-8 md:grid-cols-2 lg:gap-12">
+          {teamMembers.map((member) => (
+            <Card key={member.name} className="flex flex-col items-center text-center p-6">
+              <Image
+                src={member.image}
+                alt={`Photo of ${member.name}`}
+                width={128}
+                height={128}
+                className="rounded-full mb-4"
+                data-ai-hint={member.dataAiHint}
+              />
+              <CardHeader className="p-0 items-center">
+                <CardTitle>{member.name}</CardTitle>
+                <p className="text-primary font-medium">{member.title}</p>
+              </CardHeader>
+              <CardContent className="p-0 mt-4">
+                <p className="text-muted-foreground">{member.bio}</p>
+              </CardContent>
+            </Card>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

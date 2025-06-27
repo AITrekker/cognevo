@@ -9,6 +9,7 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/comp
 
 const navLinks = [
   { href: '#about', label: 'About' },
+  { href: '#team', label: 'Leadership' },
   { href: '#services', label: 'Our Solution' },
   { href: '#industries', label: 'Industries' },
   { href: '#contact', label: 'Contact' },
