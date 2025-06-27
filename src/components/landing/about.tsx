@@ -6,7 +6,7 @@ export default function About() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-6">
             <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">About CognEvo</h2>
-            <div className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed space-y-4">
+            <div className="max-w-[900px] text-left text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed space-y-4">
               <p>
                 Our name — a fusion of Cognitive and Evolution — reflects our vision: to transform how human expertise is captured, preserved, and shared.
               </p>
