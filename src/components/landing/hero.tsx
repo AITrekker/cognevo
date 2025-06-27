@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 
 export default function Hero() {
-  const imageSrc = "/hero.png";
+  const imageSources = ["/hero.png", "/hero1.png", "/hero2.png"];
   
   return (
     <section id="home" className="w-full py-24 md:py-32 lg:py-40">
@@ -25,14 +25,19 @@ export default function Hero() {
               </Button>
             </div>
           </div>
-          <Image
-            src={imageSrc}
-            width="600"
-            height="400"
-            alt="Hero Image"
-            className="mx-auto aspect-video overflow-hidden rounded-xl object-cover"
-            priority
-          />
+          <div className="flex flex-col gap-4">
+            {imageSources.map((src, index) => (
+              <Image
+                key={src}
+                src={src}
+                width="600"
+                height="400"
+                alt={`Hero Image ${index + 1}`}
+                className="mx-auto aspect-video overflow-hidden rounded-xl object-cover"
+                priority={index === 0}
+              />
+            ))}
+          </div>
         </div>
       </div>
     </section>
