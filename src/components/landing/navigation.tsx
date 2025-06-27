@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import { Menu, BrainCog, FileVideo2, Lightbulb, Video } from 'lucide-react';
+import { Menu, BrainCog, Lightbulb, Video, LineChart } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
@@ -33,6 +33,15 @@ const BrainVideoIcon = ({className}: {className?: string}) => (
     </div>
 );
 
+const BrainStockChartIcon = ({className}: {className?: string}) => (
+    <div className={className}>
+        <div className="relative w-full h-full">
+            <BrainCog className="w-full h-full text-blue-500" />
+            <LineChart className="absolute w-1/2 h-1/2 text-green-500 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
+        </div>
+    </div>
+);
+
 
 const logoOptions = [
     {
@@ -40,18 +49,6 @@ const logoOptions = [
         name: 'Cognitive Process',
         description: 'Fuses the idea of thought with mechanical or industrial processes.',
         color: 'text-blue-500',
-    },
-    {
-        Icon: FileVideo2,
-        name: 'Knowledge as Video',
-        description: 'Directly communicates the primary format of the captured expertise.',
-        color: 'text-slate-500',
-    },
-    {
-        Icon: Lightbulb,
-        name: 'Innovation',
-        description: 'Represents the "aha!" moment of understanding and the new insights gained from captured knowledge.',
-        color: 'text-yellow-500',
     },
     {
         Icon: BrainLightbulbIcon,
@@ -63,6 +60,12 @@ const logoOptions = [
         Icon: BrainVideoIcon,
         name: 'Visualized Expertise',
         description: 'Represents the capture of expert thought directly into a video format.',
+        color: '',
+    },
+    {
+        Icon: BrainStockChartIcon,
+        name: 'Knowledge-Driven Growth',
+        description: 'Illustrates the value and growth generated from structured, accessible expertise.',
         color: '',
     },
 ];
