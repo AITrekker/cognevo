@@ -6,7 +6,7 @@ const teamMembers = [
     name: 'Amit Gupta',
     title: 'CEO & Co-Founder',
     bio: 'Seasoned AI leader with a track record of building and launching innovative products at Google, AWS, and NVIDIA. Amit specializes in generative AI and enterprise solutions, driving growth through strategic product vision and go-to-market execution.',
-    image: 'https://placehold.co/400x400.png',
+    image: 'https://media.licdn.com/dms/image/v2/D5603AQEL_a4KATaxeQ/profile-displayphoto-shrink_400_400/B56ZdIzhIKGoAo-/0/1749273154309?e=1756339200&v=beta&t=_2nMju2uVZa8LfKp70jesPCnxkN8vvH_I4BmNi7n6PM',
     dataAiHint: 'professional headshot man',
   },
   {
@@ -36,7 +36,7 @@ export default function Team() {
                 alt={`Photo of ${member.name}`}
                 width={128}
                 height={128}
-                className="rounded-full mb-4"
+                className="rounded-full mb-4 object-cover"
                 data-ai-hint={member.dataAiHint}
               />
               <CardHeader className="p-0 items-center">
