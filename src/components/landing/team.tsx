@@ -6,14 +6,14 @@ const teamMembers = [
     name: 'Amit Gupta',
     title: 'CEO & Co-Founder',
     bio: 'Seasoned AI leader with a track record of building and launching innovative products at Google, AWS, and NVIDIA. Amit specializes in generative AI and enterprise solutions, driving growth through strategic product vision and go-to-market execution.',
-    image: 'https://media.licdn.com/dms/image/v2/D5603AQEL_a4KATaxeQ/profile-displayphoto-shrink_400_400/B56ZdIzhIKGoAo-/0/1749273154309?e=1756339200&v=beta&t=_2nMju2uVZa8LfKp70jesPCnxkN8vvH_I4BmNi7n6PM',
+    image: '/amit.jpeg',
     dataAiHint: 'professional headshot man',
   },
   {
     name: 'Rahul Sharma',
     title: 'CTO & Co-Founder',
     bio: 'Seasoned engineering leader with 20 years of experience building and scaling innovative products at Google, AWS and startups. Rahul has a proven track record of delivering complex, high-impact projects in areas like Generative AI, Search, Ads, and computer vision.',
-    image: 'https://media.licdn.com/dms/image/v2/D5603AQFo7jvr1eOivA/profile-displayphoto-shrink_400_400/B56ZYrf5XUGUAg-/0/1744486504480?e=1756339200&v=beta&t=HqBOzzA0v-VgBgaXJPteqffq88xWN0BfrZ_CK0qZmDc',
+    image: '/rahul.png',
     dataAiHint: 'professional headshot man',
   },
 ];

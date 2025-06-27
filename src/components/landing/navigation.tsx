@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import { Menu, BrainCog, Lightbulb, Video, LineChart } from 'lucide-react';
+import { Menu, BrainCog } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
@@ -15,59 +15,13 @@ const navLinks = [
   { href: '#contact', label: 'Contact' },
 ];
 
-const BrainLightbulbIcon = ({className}: {className?: string}) => (
-    <div className={className}>
-        <div className="relative w-full h-full">
-            <BrainCog className="w-full h-full text-blue-500" />
-            <Lightbulb className="absolute w-1/2 h-1/2 text-yellow-400 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
-        </div>
-    </div>
-);
-
-const BrainVideoIcon = ({className}: {className?: string}) => (
-    <div className={className}>
-        <div className="relative w-full h-full">
-            <BrainCog className="w-full h-full text-blue-500" />
-            <Video className="absolute w-1/2 h-1/2 text-red-500 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
-        </div>
-    </div>
-);
-
-const BrainStockChartIcon = ({className}: {className?: string}) => (
-    <div className={className}>
-        <div className="relative w-full h-full">
-            <BrainCog className="w-full h-full text-blue-500" />
-            <LineChart className="absolute w-1/2 h-1/2 text-green-500 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
-        </div>
-    </div>
-);
-
-
 const logoOptions = [
     {
         Icon: BrainCog,
         name: 'Cognitive Process',
-        description: 'Fuses the idea of thought with mechanical or industrial processes.',
+        description: 'Cognitive Evolution',
         color: 'text-blue-500',
-    },
-    {
-        Icon: BrainLightbulbIcon,
-        name: 'Inspired Knowledge',
-        description: 'Combines cognitive processes with innovative ideas, sparking new solutions.',
-        color: '',
-    },
-    {
-        Icon: BrainVideoIcon,
-        name: 'Visualized Expertise',
-        description: 'Represents the capture of expert thought directly into a video format.',
-        color: '',
-    },
-    {
-        Icon: BrainStockChartIcon,
-        name: 'Knowledge-Driven Growth',
-        description: 'Illustrates the value and growth generated from structured, accessible expertise.',
-        color: '',
-    },
+    }
 ];
 
 export default function Navigation() {

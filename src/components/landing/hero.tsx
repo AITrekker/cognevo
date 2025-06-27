@@ -11,7 +11,8 @@ export default function Hero() {
         <div className="grid gap-6 lg:grid-cols-2 lg:gap-12 xl:gap-16 items-center">
           <div className="space-y-4">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl font-headline text-primary">
-              Capture Expertise. Share Knowledge.
+              Capture Expertise. 
+              Share Knowledge.
             </h1>
             <p className="max-w-[600px] text-muted-foreground md:text-xl">
               CognEvo turns undocumented field expertise into accessible, on-demand video training, saving time and empowering your workforce.
@@ -33,7 +34,7 @@ export default function Hero() {
                 width="600"
                 height="400"
                 alt={`Hero Image ${index + 1}`}
-                className="mx-auto aspect-video overflow-hidden rounded-xl object-cover"
+                className="mx-auto aspect-video overflow-hidden rounded-xl object-contain"
                 priority={index === 0}
               />
             ))}
