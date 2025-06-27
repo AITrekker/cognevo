@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import { Menu, BrainCog } from 'lucide-react';
+import { Menu, BrainCircuit, Cogs, Layers, Combine } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
@@ -17,10 +17,28 @@ const navLinks = [
 
 const logoOptions = [
     {
-        Icon: BrainCog,
-        name: 'Cognitive Process',
-        description: 'Cognitive Evolution',
-        color: 'text-blue-500',
+        Icon: BrainCircuit,
+        name: 'Cognitive Evolution',
+        description: 'Represents intelligence and the "Cognitive" aspect of the brand.',
+        color: 'text-primary',
+    },
+    {
+        Icon: Cogs,
+        name: 'Industrial Process',
+        description: 'Inspired by machinery, representing process and technical expertise.',
+        color: 'text-primary',
+    },
+    {
+        Icon: Layers,
+        name: 'Knowledge Layers',
+        description: 'Symbolizes structured data and "holographic overlays" of information.',
+        color: 'text-primary',
+    },
+    {
+        Icon: Combine,
+        name: 'Human-AI Fusion',
+        description: 'Represents the synergy between human knowledge and technology.',
+        color: 'text-primary',
     }
 ];
 
