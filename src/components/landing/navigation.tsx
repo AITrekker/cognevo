@@ -1,8 +1,7 @@
-
 "use client";
 
 import Link from 'next/link';
-import { Menu, BrainCircuit, BrainCog, FileVideo2, Layers, Library, Share2 } from 'lucide-react';
+import { Menu, BrainCog, FileVideo2, Lightbulb, Captions, FileSearch, GraduationCap } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
@@ -18,40 +17,40 @@ const navLinks = [
 
 const logoOptions = [
     {
-        Icon: BrainCircuit,
-        name: 'BrainCircuit',
-        description: 'Technical & Connected. Emphasizes the technical, neural network-like aspect of knowledge.',
-        color: 'text-primary',
-    },
-    {
         Icon: BrainCog,
-        name: 'BrainCog',
-        description: 'Cognitive Process. Fuses the idea of thought with mechanical or industrial processes.',
+        name: 'Cognitive Process',
+        description: 'Fuses the idea of thought with mechanical or industrial processes.',
         color: 'text-blue-500',
     },
     {
         Icon: FileVideo2,
-        name: 'FileVideo2',
-        description: 'Knowledge as Video. Directly communicates the primary format of the captured expertise.',
+        name: 'Knowledge as Video',
+        description: 'Directly communicates the primary format of the captured expertise.',
         color: 'text-slate-500',
     },
     {
-        Icon: Layers,
-        name: 'Layers',
-        description: 'Building Knowledge. Represents compiling different sources of information into a single structured asset.',
-        color: 'text-amber-500',
+        Icon: Lightbulb,
+        name: 'Innovation',
+        description: 'Represents the "aha!" moment of understanding and the new insights gained from captured knowledge.',
+        color: 'text-yellow-500',
     },
     {
-        Icon: Library,
-        name: 'Library',
-        description: 'Centralized Expertise. Positions CognEvo as a central repository or library of knowledge.',
-        color: 'text-orange-500',
+        Icon: Captions,
+        name: 'Structured Knowledge',
+        description: 'Highlights the AI-powered transcription and data structuring, making expertise clear and accessible.',
+        color: 'text-indigo-500',
     },
     {
-        Icon: Share2,
-        name: 'Share2',
-        description: 'Networked Intelligence. Focuses on the collaborative and sharing aspect of the platform.',
-        color: 'text-purple-500',
+        Icon: FileSearch,
+        name: 'Searchable Expertise',
+        description: 'Emphasizes the ability to instantly find specific information within your knowledge base.',
+        color: 'text-green-500',
+    },
+    {
+        Icon: GraduationCap,
+        name: 'Empowered Learning',
+        description: 'Focuses on the training, upskilling, and educational outcomes for the workforce.',
+        color: 'text-red-500',
     },
 ];
 
