@@ -16,7 +16,7 @@ import {
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
-import { Mail, Phone, MapPin } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 
 const formSchema = z.object({
   name: z.string().min(2, { message: "Name must be at least 2 characters." }),
@@ -48,7 +48,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
-      <div className="container grid items-center justify-center gap-8 px-4 text-center md:px-6 lg:grid-cols-2 lg:gap-16">
+      <div className="container grid items-start justify-center gap-8 px-4 text-center md:px-6 lg:grid-cols-2 lg:gap-16">
         <div className="space-y-4 text-left">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl font-headline">Contact Us</h2>
           <p className="text-muted-foreground">
@@ -62,14 +62,8 @@ export default function Contact() {
               </a>
             </div>
             <div className="flex items-center gap-4">
-              <Phone className="w-5 h-5 text-primary" />
-              <a href="tel:+1234567890" className="text-muted-foreground hover:text-primary">
-                +1 (234) 567-890
-              </a>
-            </div>
-            <div className="flex items-center gap-4">
               <MapPin className="w-5 h-5 text-primary" />
-              <p className="text-muted-foreground">123 Innovation Drive, Tech City</p>
+              <p className="text-muted-foreground">Seattle, WA, USA</p>
             </div>
           </div>
         </div>
