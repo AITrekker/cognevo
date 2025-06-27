@@ -3,9 +3,9 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const teamMembers = [
   {
-    name: 'Alex Chen',
+    name: 'Amit Gupta',
     title: 'CEO & Co-Founder',
-    bio: 'Visionary leader with a passion for transforming industrial processes through technology. Alex brings over 15 years of experience in enterprise software and operational excellence.',
+    bio: 'Seasoned AI leader with a track record of building and launching innovative products at Google, AWS, and NVIDIA. Amit specializes in generative AI and enterprise solutions, driving growth through strategic product vision and go-to-market execution.',
     image: 'https://placehold.co/400x400.png',
     dataAiHint: 'professional headshot man',
   },
