@@ -10,10 +10,10 @@ export default function Footer() {
           &copy; {new Date().getFullYear()} CognEvo. All rights reserved.
         </p>
         <div className="flex items-center gap-4">
-          <Link href="#" className="text-sm text-muted-foreground hover:text-primary">
+          <Link href="/privacy" className="text-sm text-muted-foreground hover:text-primary">
             Privacy Policy
           </Link>
-          <Link href="#" className="text-sm text-muted-foreground hover:text-primary">
+          <Link href="/terms" className="text-sm text-muted-foreground hover:text-primary">
             Terms of Service
           </Link>
         </div>
