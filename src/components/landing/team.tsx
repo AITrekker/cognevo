@@ -26,7 +26,7 @@ export default function Team() {
               <p className="text-primary font-medium">CEO & Co-Founder</p>
               <div className="mt-4 space-y-3 text-muted-foreground">
                 <p>
-                  Amit is a veteran engineering leader with a track record of building large-scale collaboration and AI systems at Microsoft. He was the founding engineer behind Azure AD B2B and later led key initiatives in Microsoft Teams. At CognEvo, he leads vision and product direction, bringing together hands-on technical depth and strategic leadership.
+                  Amit is a veteran engineering leader with a track record of building large-scale collaboration and AI systems at Microsoft and Oracle. He was the founder of Azure AD B2B, and QnA in Microsoft Teams. At CognEvo, he leads vision and product direction, bringing together hands-on technical depth and strategic leadership.
                 </p>
                 <div className="text-sm mt-3 space-y-1">
                   <p>📍Previously: Microsoft Teams, Azure Identity</p>
@@ -51,10 +51,7 @@ export default function Team() {
               <p className="text-primary font-medium">CTO & Co-Founder</p>
               <div className="mt-4 space-y-3 text-muted-foreground">
                 <p>
-                  Veteran engineering leader with 20+ years of experience building scalable systems at Amazon and across early-stage startups.
-                </p>
-                <p>
-                  Rahul brings deep expertise in video understanding, computer vision, and applied AI. At CognEvo, he leads technical architecture and system design, turning unstructured human expertise into durable, accessible knowledge systems.
+                  Rahul has deep expertise in computer vision, video intelligence and AI-driven content understanding. At CognEvo, he leads technical architecture and system design, turning unstructured human expertise into durable, accessible knowledge systems.
                 </p>
                 <div className="text-sm mt-3 space-y-1">
                   <p>📍Previously: Amazon, Stealth AI Startups</p>
