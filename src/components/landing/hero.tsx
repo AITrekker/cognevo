@@ -15,10 +15,10 @@ export default function Hero() {
               Cognevo turns undocumented field expertise into accessible, on-demand video training, saving time and empowering your workforce.
             </p>
             <div className="flex flex-col gap-2 min-[400px]:flex-row">
-              <Button asChild size="lg">
+              <Button asChild size="lg" className="transition-all duration-300 hover:bg-primary/80 hover:scale-105">
                 <Link href="#contact">Get Started</Link>
               </Button>
-              <Button asChild size="lg" variant="secondary">
+              <Button asChild size="lg" variant="outline" className="transition-all duration-300 hover:scale-105">
                 <Link href="#services">Learn More</Link>
               </Button>
             </div>
