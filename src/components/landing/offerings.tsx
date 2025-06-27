@@ -26,11 +26,11 @@ const services = [
 
 export default function Offerings() {
   return (
-    <section id="services" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="services" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 mb-12">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline text-center">Our Solution</h2>
-          <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
+          <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed text-left">
             We provide a comprehensive suite of tools to transform your team's on-the-job expertise into a lasting, searchable asset.
           </p>
         </div>
