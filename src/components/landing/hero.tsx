@@ -12,7 +12,7 @@ export default function Hero() {
               Capture Expertise. Share Knowledge.
             </h1>
             <p className="max-w-[600px] text-muted-foreground md:text-xl">
-              Cognevo turns undocumented field expertise into accessible, on-demand video training, saving time and empowering your workforce.
+              CognEvo turns undocumented field expertise into accessible, on-demand video training, saving time and empowering your workforce.
             </p>
             <div className="flex flex-col gap-2 min-[400px]:flex-row">
               <Button asChild size="lg" className="transition-all duration-300 hover:bg-primary/80 hover:scale-105">

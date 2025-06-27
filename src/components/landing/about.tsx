@@ -14,9 +14,9 @@ export default function About() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">About Cognevo</h2>
+            <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">About CognEvo</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              In high-stakes environments, critical knowledge lives in the heads of experienced technicians, but is rarely captured. Cognevo was born from a simple idea: what if we could durably store that tribal knowledge, understand it, and make it available for anyone, anytime, in a format they can use? We're on a mission to solve the "missing data" problem, one repair at a time.
+              Our name, a blend of "Cognitive Evolution," reflects our mission to evolve how human expertise is captured and shared. In high-stakes environments, critical knowledge lives in the heads of experienced technicians, but is rarely captured. CognEvo was born from a simple idea: what if we could durably store that tribal knowledge, understand it, and make it available for anyone, anytime, in a format they can use? We're on a mission to solve the "missing data" problem, one repair at a time.
             </p>
           </div>
         </div>

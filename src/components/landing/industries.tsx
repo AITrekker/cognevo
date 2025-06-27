@@ -41,7 +41,7 @@ export default function Industries() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Built for Critical Industries</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
-            From the workshop floor to mission-critical operations, Cognevo provides the tools to safeguard and share irreplaceable expertise.
+            From the workshop floor to mission-critical operations, CognEvo provides the tools to safeguard and share irreplaceable expertise.
           </p>
         </div>
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
