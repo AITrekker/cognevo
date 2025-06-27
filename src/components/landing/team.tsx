@@ -10,10 +10,10 @@ const teamMembers = [
     dataAiHint: 'professional headshot man',
   },
   {
-    name: 'Rahul Singh',
+    name: 'Rahul Sharma',
     title: 'CTO & Co-Founder',
     bio: 'Seasoned engineering leader with 20 years of experience building and scaling innovative products at Google, AWS and startups. Rahul has a proven track record of delivering complex, high-impact projects in areas like Generative AI, Search, Ads, and computer vision.',
-    image: 'https://media.licdn.com/dms/image/D5603AQFlk_4z0J2gTg/profile-displayphoto-shrink_400_400/0/1699505504245?e=1756339200&v=beta&t=j0rYqD_zO6pQkXl5w9wL1m4b2e8J9wJ3gZ2zX5C4zK4',
+    image: 'https://media.licdn.com/dms/image/C4D03AQHwYJ-P8_eU_A/profile-displayphoto-shrink_400_400/0/1516259029624?e=1728518400&v=beta&t=48Vf3e4uY4Jb0B8z-2hY8l8jW5x0x7R8k3Y9wZ4s1J0',
     dataAiHint: 'professional headshot man',
   },
 ];
