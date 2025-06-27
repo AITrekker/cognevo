@@ -1,10 +1,11 @@
 "use client";
 
 import Link from 'next/link';
-import { Menu, BrainCircuit, BrainCog, FileVideo2, Layers } from 'lucide-react';
+import { Menu, BrainCircuit, BrainCog, FileVideo2, Layers, Library, Share2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
+import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from '@/components/ui/tooltip';
 
 const navLinks = [
   { href: '#about', label: 'About' },
@@ -13,41 +14,69 @@ const navLinks = [
   { href: '#contact', label: 'Contact' },
 ];
 
+const logoOptions = [
+    {
+        Icon: BrainCircuit,
+        name: 'BrainCircuit',
+        description: 'Technical & Connected. Emphasizes the technical, neural network-like aspect of knowledge.',
+        color: 'text-primary',
+    },
+    {
+        Icon: BrainCog,
+        name: 'BrainCog',
+        description: 'Cognitive Process. Fuses the idea of thought with mechanical or industrial processes.',
+        color: 'text-blue-500',
+    },
+    {
+        Icon: FileVideo2,
+        name: 'FileVideo2',
+        description: 'Knowledge as Video. Directly communicates the primary format of the captured expertise.',
+        color: 'text-slate-500',
+    },
+    {
+        Icon: Layers,
+        name: 'Layers',
+        description: 'Building Knowledge. Represents compiling different sources of information into a single structured asset.',
+        color: 'text-amber-500',
+    },
+    {
+        Icon: Library,
+        name: 'Library',
+        description: 'Centralized Expertise. Positions CognEvo as a central repository or library of knowledge.',
+        color: 'text-orange-500',
+    },
+    {
+        Icon: Share2,
+        name: 'Share2',
+        description: 'Networked Intelligence. Focuses on the collaborative and sharing aspect of the platform.',
+        color: 'text-purple-500',
+    },
+];
+
 export default function Navigation() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-20 items-center justify-between">
-        {/* Desktop Logo Options */}
-        <div className="hidden md:flex items-center gap-8">
-          {/* Option 1: Current */}
-          <Link href="#" className="flex items-center gap-2" prefetch={false}>
-            <BrainCircuit className="h-6 w-6 text-primary" />
-            <span className="text-xl font-bold text-foreground font-headline">
-              Cogn<span className="font-normal">Evo</span>
-            </span>
-          </Link>
-          {/* Option 2: BrainCog */}
-          <Link href="#" className="flex items-center gap-2" prefetch={false}>
-            <BrainCog className="h-6 w-6 text-blue-500" />
-            <span className="text-xl font-bold text-foreground font-headline">
-              Cogn<span className="font-normal">Evo</span>
-            </span>
-          </Link>
-          {/* Option 3: FileVideo2 */}
-          <Link href="#" className="flex items-center gap-2" prefetch={false}>
-            <FileVideo2 className="h-6 w-6 text-slate-500" />
-            <span className="text-xl font-bold text-foreground font-headline">
-              Cogn<span className="font-normal">Evo</span>
-            </span>
-          </Link>
-          {/* Option 4: Layers */}
-          <Link href="#" className="flex items-center gap-2" prefetch={false}>
-            <Layers className="h-6 w-6 text-amber-500" />
-            <span className="text-xl font-bold text-foreground font-headline">
-              Cogn<span className="font-normal">Evo</span>
-            </span>
-          </Link>
-        </div>
+        <TooltipProvider>
+            <div className="hidden md:flex items-center gap-6">
+                {logoOptions.map((logo) => (
+                    <Tooltip key={logo.name}>
+                        <TooltipTrigger asChild>
+                            <Link href="#" className="flex items-center gap-2" prefetch={false}>
+                                <logo.Icon className={`h-6 w-6 ${logo.color}`} />
+                                <span className="text-xl font-bold text-foreground font-headline">
+                                    Cogn<span className="font-normal">Evo</span>
+                                </span>
+                            </Link>
+                        </TooltipTrigger>
+                        <TooltipContent className="max-w-xs text-left">
+                            <p className="font-bold">{logo.name}</p>
+                            <p className="text-sm text-muted-foreground">{logo.description}</p>
+                        </TooltipContent>
+                    </Tooltip>
+                ))}
+            </div>
+        </TooltipProvider>
         
         {/* Mobile Logo */}
         <div className="md:hidden">
