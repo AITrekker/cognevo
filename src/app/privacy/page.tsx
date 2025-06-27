@@ -8,7 +8,7 @@ export default function PrivacyPolicy() {
       <main className="flex-1 container py-12 md:py-24 lg:py-32">
         <div className="max-w-4xl mx-auto space-y-8">
           <h1 className="text-4xl font-bold font-headline text-primary">Privacy Policy</h1>
-          <p className="text-muted-foreground">Last Updated: {new Date().toLocaleDateString()}</p>
+          <p className="text-muted-foreground">Last Updated: July 29, 2024</p>
 
           <div className="space-y-6 text-muted-foreground">
             <p>
@@ -57,17 +57,22 @@ export default function PrivacyPolicy() {
               </li>
             </ul>
 
-            <h2 className="text-2xl font-bold text-foreground">4. Security of Your Information</h2>
+            <h2 className="text-2xl font-bold text-foreground">4. Cookies and Tracking Technologies</h2>
+            <p>
+                We may use cookies, web beacons, tracking pixels, and other tracking technologies on the Service to help customize the Service and improve your experience. When you access the Service, your personal information is not collected through the use of tracking technology. Most browsers are set to accept cookies by default. You can remove or reject cookies, but be aware that such action could affect the availability and functionality of the Service.
+            </p>
+
+            <h2 className="text-2xl font-bold text-foreground">5. Security of Your Information</h2>
             <p>
               We use administrative, technical, and physical security measures to help protect your information. While we have taken reasonable steps to secure the information you provide to us, please be aware that despite our efforts, no security measures are perfect or impenetrable.
             </p>
 
-            <h2 className="text-2xl font-bold text-foreground">5. Changes to This Privacy Policy</h2>
+            <h2 className="text-2xl font-bold text-foreground">6. Changes to This Privacy Policy</h2>
             <p>
               We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page. You are advised to review this Privacy Policy periodically for any changes.
             </p>
 
-            <h2 className="text-2xl font-bold text-foreground">6. Contact Us</h2>
+            <h2 className="text-2xl font-bold text-foreground">7. Contact Us</h2>
             <p>If you have questions or comments about this Privacy Policy, please contact us at: <a href="mailto:contact@cognevo.com" className="text-primary hover:underline">contact@cognevo.com</a></p>
           </div>
         </div>

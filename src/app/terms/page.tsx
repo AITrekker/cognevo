@@ -8,7 +8,7 @@ export default function TermsOfService() {
       <main className="flex-1 container py-12 md:py-24 lg:py-32">
         <div className="max-w-4xl mx-auto space-y-8">
           <h1 className="text-4xl font-bold font-headline text-primary">Terms of Service</h1>
-          <p className="text-muted-foreground">Last Updated: {new Date().toLocaleDateString()}</p>
+          <p className="text-muted-foreground">Last Updated: July 29, 2024</p>
 
           <div className="space-y-6 text-muted-foreground">
             <p>
