@@ -9,10 +9,10 @@ export default function Hero() {
         <div className="grid gap-6 lg:grid-cols-2 lg:gap-12 xl:gap-16 items-center">
           <div className="space-y-4">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl font-headline text-primary">
-              Turn Tribal Knowledge into Your Greatest Asset.
+              Capture Expertise. Share Knowledge.
             </h1>
             <p className="max-w-[600px] text-muted-foreground md:text-xl">
-              Don&apos;t let decades of experience walk out the door. CognEvo captures critical know-how, turning it into on-demand video instructions that empower your entire workforce.
+              CognEvo turns undocumented field expertise into accessible, on-demand video training, saving time and empowering your workforce.
             </p>
             <div className="flex flex-col gap-2 min-[400px]:flex-row">
               <Button asChild size="lg" className="transition-all duration-300 hover:bg-primary/80 hover:scale-105">
@@ -29,7 +29,7 @@ export default function Hero() {
             height="400"
             alt="Hero Image"
             className="mx-auto aspect-video overflow-hidden rounded-xl object-cover"
-            data-ai-hint="technician circuit board"
+            data-ai-hint="technician training"
           />
         </div>
       </div>
