@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 import Image from 'next/image';
 
 export default function Hero() {
-  const imageSources = ["/hero.png", "/hero1.png", "/hero2.png"];
+  const imageSources = ["/hero3.png"];
   
   return (
     <section id="home" className="w-full py-24 md:py-32 lg:py-40">
