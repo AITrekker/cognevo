@@ -1,21 +1,21 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Wrench, Construction, Factory, Rocket, Wind, Stethoscope } from 'lucide-react';
+import { Wrench, Factory, Rocket, Wind, Stethoscope, Users } from 'lucide-react';
 
 const industries = [
   {
-    icon: <Wrench className="w-8 h-8 text-primary" />,
-    title: 'Automotive Repair',
-    description: 'Empower mechanics with instant access to shared diagnostics and non-standard repair techniques.',
-  },
-  {
-    icon: <Construction className="w-8 h-8 text-primary" />,
-    title: 'Appliance Services',
-    description: 'Equip field technicians with a library of video guides for complex diagnostics and repairs.',
+    icon: <Users className="w-8 h-8 text-primary" />,
+    title: 'Enterprise & Corporate Training',
+    description: 'Accelerate onboarding and upskill your workforce with a centralized library of expert knowledge.',
   },
   {
     icon: <Factory className="w-8 h-8 text-primary" />,
-    title: 'Industrial Manufacturing',
-    description: 'Preserve critical machine maintenance and operational knowledge from retiring experts.',
+    title: 'Advanced Manufacturing',
+    description: 'Improve safety and efficiency by standardizing complex machine operation and maintenance procedures.',
+  },
+  {
+    icon: <Wrench className="w-8 h-8 text-primary" />,
+    title: 'Technical Field Services',
+    description: 'Empower frontline workers with instant access to a library of video guides for diagnostics and repairs.',
   },
   {
     icon: <Rocket className="w-8 h-8 text-primary" />,
@@ -39,9 +39,9 @@ export default function Industries() {
     <section id="industries" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
-          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Built for Critical Industries</h2>
+          <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline">Transforming Knowledge Across Industries</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
-            From the workshop floor to mission-critical operations, CognEvo provides the tools to safeguard and share irreplaceable expertise.
+            From the factory floor to the corporate classroom, CognEvo empowers teams by turning institutional knowledge into a scalable asset.
           </p>
         </div>
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
