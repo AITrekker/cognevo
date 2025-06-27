@@ -26,10 +26,7 @@ export default function Team() {
               <p className="text-primary font-medium">CEO & Co-Founder</p>
               <div className="mt-4 space-y-3 text-muted-foreground">
                 <p>
-                  Former Microsoft engineering leader with over 20 years of experience building large-scale collaboration, communication, and AI-driven systems.
-                </p>
-                <p>
-                  Amit specializes in generative AI, intelligent agents, and enterprise productivity — and was the founding engineering manager behind Azure Active Directory B2B. At CognEvo, he leads vision and product strategy to help teams capture and reuse their tribal knowledge through agentic intelligence.
+                  Amit is a veteran engineering leader with a track record of building large-scale collaboration and AI systems at Microsoft. He was the founding engineer behind Azure AD B2B and later led key initiatives in Microsoft Teams. At CognEvo, he leads vision and product direction, bringing together hands-on technical depth and strategic leadership.
                 </p>
                 <div className="text-sm mt-3 space-y-1">
                   <p>📍Previously: Microsoft Teams, Azure Identity</p>
