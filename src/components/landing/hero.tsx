@@ -29,7 +29,7 @@ export default function Hero() {
             height="400"
             alt="Hero Image"
             className="mx-auto aspect-video overflow-hidden rounded-xl object-cover"
-            data-ai-hint="knowledge technology"
+            data-ai-hint="technician circuit board"
           />
         </div>
       </div>
