@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import { Menu, BrainCircuit, Cog, Layers, Combine } from 'lucide-react';
+import { Menu, BrainCircuit } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
@@ -15,55 +15,26 @@ const navLinks = [
   { href: '#contact', label: 'Contact' },
 ];
 
-const logoOptions = [
-    {
-        Icon: BrainCircuit,
-        name: 'Cognitive Evolution',
-        description: 'Represents intelligence and the "Cognitive" aspect of the brand.',
-        color: 'text-primary',
-    },
-    {
-        Icon: Cog,
-        name: 'Industrial Process',
-        description: 'Inspired by machinery, representing process and technical expertise.',
-        color: 'text-primary',
-    },
-    {
-        Icon: Layers,
-        name: 'Knowledge Layers',
-        description: 'Symbolizes structured data and "holographic overlays" of information.',
-        color: 'text-primary',
-    },
-    {
-        Icon: Combine,
-        name: 'Human-AI Fusion',
-        description: 'Represents the synergy between human knowledge and technology.',
-        color: 'text-primary',
-    }
-];
-
 export default function Navigation() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-20 items-center justify-between">
         <TooltipProvider>
-            <div className="hidden md:flex items-center gap-6">
-                {logoOptions.map((logo) => (
-                    <Tooltip key={logo.name}>
-                        <TooltipTrigger asChild>
-                            <Link href="#" className="flex items-center gap-2" prefetch={false}>
-                                <logo.Icon className={`h-6 w-6 ${logo.color}`} />
-                                <span className="text-xl font-bold text-foreground font-headline">
-                                    Cogn<span className="font-normal">Evo</span>
-                                </span>
-                            </Link>
-                        </TooltipTrigger>
-                        <TooltipContent className="max-w-xs text-left">
-                            <p className="font-bold">{logo.name}</p>
-                            <p className="text-sm text-muted-foreground">{logo.description}</p>
-                        </TooltipContent>
-                    </Tooltip>
-                ))}
+            <div className="hidden md:flex items-center">
+                <Tooltip>
+                    <TooltipTrigger asChild>
+                        <Link href="/" className="flex items-center gap-2" prefetch={false}>
+                            <BrainCircuit className="h-6 w-6 text-primary" />
+                            <span className="text-xl font-bold text-foreground font-headline">
+                                Cogn<span className="font-normal">Evo</span>
+                            </span>
+                        </Link>
+                    </TooltipTrigger>
+                    <TooltipContent className="max-w-xs text-left">
+                        <p className="font-bold">Cognitive Evolution</p>
+                        <p className="text-sm text-muted-foreground">Represents intelligence and the "Cognitive" aspect of the brand.</p>
+                    </TooltipContent>
+                </Tooltip>
             </div>
         </TooltipProvider>
         
