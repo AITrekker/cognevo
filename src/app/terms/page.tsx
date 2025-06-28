@@ -12,7 +12,7 @@ export default function TermsOfService() {
 
           <div className="space-y-6 text-muted-foreground">
             <p>
-              Please read these Terms of Service ("Terms") carefully before using the CognEvo service ("Service") operated by CognEvo ("us", "we", or "our"). Your access to and use of the Service is conditioned upon your acceptance of and compliance with these Terms.
+              Please read these Terms of Service ("Terms") carefully before using the Cognevo service ("Service") operated by Cognevo ("us", "we", or "our"). Your access to and use of the Service is conditioned upon your acceptance of and compliance with these Terms.
             </p>
 
             <h2 className="text-2xl font-bold text-foreground">1. Acceptance of Terms</h2>
@@ -36,7 +36,7 @@ export default function TermsOfService() {
 
             <h2 className="text-2xl font-bold text-foreground">4. Intellectual Property</h2>
             <p>
-              The Service and its original content (excluding User-Generated Content), features and functionality are and will remain the exclusive property of CognEvo and its licensors.
+              The Service and its original content (excluding User-Generated Content), features and functionality are and will remain the exclusive property of Cognevo and its licensors.
             </p>
 
             <h2 className="text-2xl font-bold text-foreground">5. Termination</h2>
@@ -46,7 +46,7 @@ export default function TermsOfService() {
 
             <h2 className="text-2xl font-bold text-foreground">6. Limitation Of Liability</h2>
             <p>
-              In no event shall CognEvo, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the Service.
+              In no event shall Cognevo, nor its directors, employees, partners, agents, suppliers, or affiliates, be liable for any indirect, incidental, special, consequential or punitive damages, including without limitation, loss of profits, data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the Service.
             </p>
             
             <h2 className="text-2xl font-bold text-foreground">7. Disclaimer</h2>

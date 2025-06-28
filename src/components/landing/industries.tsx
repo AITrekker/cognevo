@@ -41,7 +41,7 @@ export default function Industries() {
         <div className="flex flex-col items-center justify-center space-y-4 mb-12">
           <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl font-headline text-center">Transforming Knowledge Across Industries</h2>
           <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed text-left">
-            From the factory floor to the corporate classroom, CognEvo empowers teams by turning institutional knowledge into a scalable asset.
+            From the factory floor to the corporate classroom, Cognevo empowers teams by turning institutional knowledge into a scalable asset.
           </p>
         </div>
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">

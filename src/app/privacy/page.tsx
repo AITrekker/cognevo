@@ -12,7 +12,7 @@ export default function PrivacyPolicy() {
 
           <div className="space-y-6 text-muted-foreground">
             <p>
-              CognEvo ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our services.
+              Cognevo ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our services.
             </p>
 
             <h2 className="text-2xl font-bold text-foreground">1. Information We Collect</h2>
