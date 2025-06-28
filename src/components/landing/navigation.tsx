@@ -1,7 +1,7 @@
 "use client";
 
 import Link from 'next/link';
-import { Menu, BrainCircuit, Cogs, Layers, Combine } from 'lucide-react';
+import { Menu, BrainCircuit, Cog, Layers, Combine } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '@/components/logo';
@@ -23,7 +23,7 @@ const logoOptions = [
         color: 'text-primary',
     },
     {
-        Icon: Cogs,
+        Icon: Cog,
         name: 'Industrial Process',
         description: 'Inspired by machinery, representing process and technical expertise.',
         color: 'text-primary',
