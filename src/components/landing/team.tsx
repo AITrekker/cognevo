@@ -22,15 +22,15 @@ export default function Team() {
               data-ai-hint="professional headshot man"
             />
             <div className="text-left w-full">
-              <h3 className="text-2xl font-bold">👤 Amit Gupta</h3>
+              <h3 className="text-2xl font-bold">Amit Gupta</h3>
               <p className="text-primary font-medium">CEO & Co-Founder</p>
               <div className="mt-4 space-y-3 text-muted-foreground">
                 <p>
                   Amit is a veteran engineering leader with a track record of building large-scale collaboration and AI systems at Microsoft and Oracle. He was the founder of Azure AD B2B, and QnA in Microsoft Teams. At Cognevo, he leads vision and product direction, bringing together hands-on technical depth and strategic leadership.
                 </p>
                 <div className="text-sm mt-3 space-y-1">
-                  <p>📍Previously: Microsoft Teams, Azure, Oracle OCI</p>
-                  <p>🎓 MS, MBA</p>
+                  <p>Previously: Microsoft Teams, Azure, Oracle OCI</p>
+                  <p>MS, MBA</p>
                 </div>
               </div>
             </div>
@@ -47,15 +47,15 @@ export default function Team() {
               data-ai-hint="professional headshot man"
             />
             <div className="text-left w-full">
-              <h3 className="text-2xl font-bold">👤 Rahul Sharma</h3>
+              <h3 className="text-2xl font-bold">Rahul Sharma</h3>
               <p className="text-primary font-medium">CTO & Co-Founder</p>
               <div className="mt-4 space-y-3 text-muted-foreground">
                 <p>
                   Rahul has deep expertise in computer vision, video intelligence and AI-driven content understanding. At Cognevo, he leads technical architecture and system design, turning unstructured human expertise into durable, accessible knowledge systems.
                 </p>
                 <div className="text-sm mt-3 space-y-1">
-                  <p>📍Previously: Amazon, USC, IIT</p>
-                  <p>🎓 MS, PhD</p>
+                  <p>Previously: Amazon, USC, IIT</p>
+                  <p>MS, PhD</p>
                 </div>
               </div>
             </div>
