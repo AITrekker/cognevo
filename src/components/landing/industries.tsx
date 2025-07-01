@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Wrench, Factory, Rocket, Wind, Stethoscope, Users } from 'lucide-react';
+import { Wrench, Factory, Rocket, Siren, Stethoscope, Users } from 'lucide-react';
 
 const industries = [
   {
@@ -23,9 +23,9 @@ const industries = [
     description: 'Ensure mission-readiness by capturing and sharing critical equipment maintenance procedures.',
   },
   {
-    icon: <Wind className="w-8 h-8 text-primary" />,
-    title: 'Energy & Utilities',
-    description: 'Standardize complex maintenance and safety procedures across distributed field teams.',
+    icon: <Siren className="w-8 h-8 text-primary" />,
+    title: 'First Responders',
+    description: 'Enable police and fire departments to capture critical incident response procedures, ensuring consistent training and on-the-job guidance.',
   },
   {
     icon: <Stethoscope className="w-8 h-8 text-primary" />,
